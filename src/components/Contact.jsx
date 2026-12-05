@@ -90,14 +90,18 @@ export default function Contact({ setActiveSection }) {
           </motion.p>
         </motion.div>
 
-        <div className="grid lg:grid-cols-5 gap-10 lg:gap-16">
+        <div className={contactData.showForm
+          ? 'grid lg:grid-cols-5 gap-10 lg:gap-16'
+          : 'grid gap-8 max-w-lg mx-auto'}>
           {/* Left — contact info */}
           <motion.div
             variants={stagger(0.12)}
             initial="hidden"
             whileInView="show"
             viewport={{ once: true }}
-            className="lg:col-span-2 flex flex-col gap-6"
+            className={contactData.showForm
+              ? 'lg:col-span-2 flex flex-col gap-6'
+              : 'flex flex-col gap-6'}
           >
             {contactInfo.map(({ icon: Icon, label, value }) => (
               <motion.div
@@ -154,6 +158,7 @@ export default function Contact({ setActiveSection }) {
           </motion.div>
 
           {/* Right — form */}
+          {contactData.showForm && (
           <motion.div
             variants={slideRight}
             initial="hidden"
@@ -212,6 +217,7 @@ export default function Contact({ setActiveSection }) {
               </motion.button>
             </form>
           </motion.div>
+          )}
         </div>
       </div>
 

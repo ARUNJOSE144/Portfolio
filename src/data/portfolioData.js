@@ -272,6 +272,8 @@ export const experiences = [
 
 // ─── CONTACT ──────────────────────────────────────────────────────────────────
 export const contactData = {
+  // Set to true to bring back the name/email/message form and its Send button.
+  showForm: false,
   email: 'arun.jose144@gmail.com',
   phone: '+91 8891784776',
   location: 'Angamaly, Kerala, India',
