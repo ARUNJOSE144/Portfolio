@@ -240,8 +240,7 @@ export default function Hero({ setActiveSection }) {
               {/* Floating badges */}
               {[
                 { label: 'React', pos: '-top-2 -right-4', delay: 0 },
-                { label: 'Kafka', pos: '-bottom-2 -left-4', delay: 0.2 },
-                { label: 'Spring Boot', pos: 'top-1/2 -right-14', delay: 0.4 },
+                { label: 'Spring Boot', pos: '-bottom-2 -left-4', delay: 0.2 },
               ].map(({ label, pos, delay }) => (
                 <motion.div
                   key={label}
