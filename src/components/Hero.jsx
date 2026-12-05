@@ -218,12 +218,23 @@ export default function Hero({ setActiveSection }) {
                 className="absolute inset-4 rounded-full border border-dashed border-accent/20"
               />
 
-              {/* Avatar placeholder */}
+              {/* Avatar */}
               <div className="absolute inset-8 rounded-full overflow-hidden
                               bg-gradient-to-br from-primary-600/40 via-primary-800/60 to-dark-800
                               border-2 border-primary-500/30 shadow-glow
                               flex items-center justify-center">
-                <span className="text-6xl font-extrabold gradient-text select-none">AJ</span>
+                {heroData.photo ? (
+                  <img
+                    src={heroData.photo}
+                    alt={heroData.name}
+                    width={320}
+                    height={320}
+                    loading="eager"
+                    className="w-full h-full object-cover object-center"
+                  />
+                ) : (
+                  <span className="text-6xl font-extrabold gradient-text select-none">AJ</span>
+                )}
               </div>
 
               {/* Floating badges */}

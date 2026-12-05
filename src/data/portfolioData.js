@@ -11,6 +11,8 @@ export const navLinks = [
 export const heroData = {
   greeting: "Hi, I'm",
   name: 'Arun Jose',
+  // Set to null to fall back to the "AJ" initials avatar.
+  photo: '/arun-jose.webp',
   roles: [
     'Senior Technical Lead',
     'Full-Stack Engineer',
