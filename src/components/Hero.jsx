@@ -145,16 +145,18 @@ export default function Hero({ setActiveSection }) {
               transition={{ delay: 0.85, duration: 0.6 }}
               className="flex flex-wrap items-center justify-center lg:justify-start gap-4 mb-10"
             >
-              <Link to="contact" smooth duration={600} offset={-64}>
-                <motion.button
-                  whileHover={{ scale: 1.05, y: -2 }}
-                  whileTap={{ scale: 0.97 }}
-                  className="btn-primary"
-                >
-                  {heroData.cta.primary.label}
-                  <FiArrowRight size={16} />
-                </motion.button>
-              </Link>
+              {heroData.cta.primary && (
+                <Link to="contact" smooth duration={600} offset={-64}>
+                  <motion.button
+                    whileHover={{ scale: 1.05, y: -2 }}
+                    whileTap={{ scale: 0.97 }}
+                    className="btn-primary"
+                  >
+                    {heroData.cta.primary.label}
+                    <FiArrowRight size={16} />
+                  </motion.button>
+                </Link>
+              )}
 
               <Link to="projects" smooth duration={600} offset={-64}>
                 <motion.button

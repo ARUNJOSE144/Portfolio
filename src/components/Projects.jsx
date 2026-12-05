@@ -128,6 +128,7 @@ export default function Projects({ setActiveSection }) {
 
         {/* Grid */}
         <motion.div
+          key={showAll ? 'all' : 'featured'}
           variants={stagger(0.08)}
           initial="hidden"
           whileInView="show"

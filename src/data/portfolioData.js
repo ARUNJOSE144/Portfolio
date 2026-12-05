@@ -21,7 +21,8 @@ export const heroData = {
   description:
     'Senior Technical Lead with 10+ years building enterprise telecom platforms at 6D Technologies, currently leading a team of 11. Hands-on across Java, Spring Boot, React and microservices — and driving AI-assisted development across the team.',
   cta: {
-    primary:  { label: 'Get in Touch',  href: '#contact'  },
+    // Set back to { label: 'Get in Touch', href: '#contact' } to show the button again.
+    primary:  null,
     secondary:{ label: 'View Projects', href: '#projects' },
   },
   socials: {
@@ -57,7 +58,7 @@ export const aboutData = {
       year:   '2013 – 2016',
     },
   ],
-  resumeLink: 'https://drive.google.com/file/d/1ftXuVCqrOm94Ii_MZUciGk7K5tX6TLPU/view?usp=drive_link',
+  resumeLink: '/Arun_Jose_Senior_Technical_Lead_Resume.pdf',
 }
 
 // ─── SKILLS ───────────────────────────────────────────────────────────────────
