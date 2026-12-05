@@ -1,7 +1,7 @@
 import { useState } from 'react'
 import { motion, AnimatePresence } from 'framer-motion'
 import SectionWrapper, { fadeUp, stagger, slideLeft } from './SectionWrapper'
-import { skillCategories } from '../data/portfolioData'
+import { skillCategories, otherSkills } from '../data/portfolioData'
 
 function SkillBar({ name, level, color, index }) {
   return (
@@ -53,7 +53,7 @@ export default function Skills({ setActiveSection }) {
             Technical <span className="gradient-text">Skills</span>
           </motion.h2>
           <motion.p variants={fadeUp} className="section-subtitle max-w-xl mx-auto">
-            A curated set of tools and technologies I use to build full-stack and AI-powered products.
+            The stack I build enterprise platforms with, day to day.
           </motion.p>
         </motion.div>
 
@@ -123,11 +123,7 @@ export default function Skills({ setActiveSection }) {
             Also experienced with
           </motion.p>
           <div className="flex flex-wrap justify-center gap-2">
-            {[
-              'GraphQL','Redis','Prisma','tRPC','Stripe','Socket.io',
-              'Jest','Cypress','Storybook','Webpack','Vite','Three.js',
-              'Kubernetes','Terraform','Nginx','Vercel','Supabase',
-            ].map((tech, i) => (
+            {otherSkills.map((tech, i) => (
               <motion.span
                 key={tech}
                 variants={{ hidden: { opacity: 0, scale: 0.8 }, show: { opacity: 1, scale: 1 } }}

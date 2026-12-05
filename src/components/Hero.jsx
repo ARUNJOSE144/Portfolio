@@ -86,7 +86,7 @@ export default function Hero({ setActiveSection }) {
                          glass text-xs font-mono text-primary-300"
             >
               <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse-slow" />
-              Senior Tech Lead · 9+ Years Experience
+              Senior Technical Lead · 10+ Years Experience
             </motion.div>
 
             {/* Greeting + name */}
@@ -227,7 +227,7 @@ export default function Hero({ setActiveSection }) {
               {/* Floating badges */}
               {[
                 { label: 'React', pos: '-top-2 -right-4', delay: 0 },
-                { label: 'AI/ML', pos: '-bottom-2 -left-4', delay: 0.2 },
+                { label: 'Kafka', pos: '-bottom-2 -left-4', delay: 0.2 },
                 { label: 'Spring Boot', pos: 'top-1/2 -right-14', delay: 0.4 },
               ].map(({ label, pos, delay }) => (
                 <motion.div

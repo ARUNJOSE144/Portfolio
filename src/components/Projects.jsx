@@ -38,28 +38,34 @@ function ProjectCard({ project, index }) {
               </span>
             )}
           </div>
-          <div className="flex items-center gap-2 opacity-0 group-hover:opacity-100 transition-opacity duration-300">
-            <a
-              href={project.github}
-              target="_blank"
-              rel="noopener noreferrer"
-              onClick={e => e.stopPropagation()}
-              className="p-2 rounded-lg glass text-slate-400 hover:text-white transition-colors"
-              aria-label="GitHub"
-            >
-              <FiGithub size={16} />
-            </a>
-            <a
-              href={project.live}
-              target="_blank"
-              rel="noopener noreferrer"
-              onClick={e => e.stopPropagation()}
-              className="p-2 rounded-lg glass text-slate-400 hover:text-white transition-colors"
-              aria-label="Live demo"
-            >
-              <FiExternalLink size={16} />
-            </a>
-          </div>
+          {(project.github || project.live) && (
+            <div className="flex items-center gap-2 opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+              {project.github && (
+                <a
+                  href={project.github}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  onClick={e => e.stopPropagation()}
+                  className="p-2 rounded-lg glass text-slate-400 hover:text-white transition-colors"
+                  aria-label="GitHub"
+                >
+                  <FiGithub size={16} />
+                </a>
+              )}
+              {project.live && (
+                <a
+                  href={project.live}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  onClick={e => e.stopPropagation()}
+                  className="p-2 rounded-lg glass text-slate-400 hover:text-white transition-colors"
+                  aria-label="Live demo"
+                >
+                  <FiExternalLink size={16} />
+                </a>
+              )}
+            </div>
+          )}
         </div>
 
         <h3 className="text-lg font-bold text-white mb-3 group-hover:text-primary-200 transition-colors">
@@ -116,7 +122,7 @@ export default function Projects({ setActiveSection }) {
             Featured <span className="gradient-text">Projects</span>
           </motion.h2>
           <motion.p variants={fadeUp} className="section-subtitle max-w-xl mx-auto">
-            A selection of projects I'm proud of — from AI tools to full-stack platforms.
+            Enterprise telecom platforms built at 6D Technologies — campaign management, commissioning and the integration layers behind them.
           </motion.p>
         </motion.div>
 
